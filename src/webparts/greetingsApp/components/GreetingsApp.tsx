@@ -14,7 +14,7 @@ export default class GreetingsApp extends React.Component<IGreetingsAppProps, {}
       fontWeight: this.props.fontWeight
     } as React.CSSProperties;
 
-    const getGreeting = () => {
+    const getGreeting = (): string => {
       const hour = new Date().getHours();
       if (hour < 12)
         return "Good Morning!";
@@ -22,7 +22,7 @@ export default class GreetingsApp extends React.Component<IGreetingsAppProps, {}
         return "Good Afternoon!";
       else
         return "Good Evening!";
-    }
+    };
 
     return (
       <div className={styles.personalGreeting}>

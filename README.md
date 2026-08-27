@@ -33,17 +33,21 @@ To use the Greetings Web Part, follow these steps:
     ```bash
     npm install
     ```
-4. **Build the project:**
+4. **Use Node.js 16:**
     ```bash
-    gulp build
+    nvm use 16
     ```
-5. **Bundle the project:**
+5. **Build the project:**
     ```bash
-    gulp bundle --ship
+    npx gulp build
     ```
-6. **Package the solution:**
+6. **Bundle the project:**
     ```bash
-    gulp package-solution --ship
+    npx gulp bundle --ship
+    ```
+7. **Package the solution:**
+    ```bash
+    npx gulp package-solution --ship
     ```
 
 ## Deployment
